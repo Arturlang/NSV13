@@ -190,3 +190,4 @@ Temporary Items
 
 # Common build tooling, C B T
 !/tools/build
+nsv13.json
