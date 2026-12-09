@@ -1271,16 +1271,14 @@ Random starsystem. Excluded from starmap saving, as they're generated at init.
 			list(
 				tag = "radioactive",
 				label = "Radioactive",
-			), 0.5;
-			list(
+			), 0.5; list(
 				tag = "blackhole",
 				label = "Blackhole",
 			),
 			list(
 				tag = "quasar",
 				label = "Quasar",
-			), 0.75;
-			list(
+			), 0.75; list(
 				tag = "accretiondisk",
 				label = "Accretion disk",
 			),
@@ -1467,16 +1465,14 @@ Random starsystem. Excluded from starmap saving, as they're generated at init.
 			list(
 				tag = "radioactive",
 				label = "Radioactive",
-			), 0.5;
-			list(
+			), 0.5; list(
 				tag = "blackhole",
 				label = "Blackhole",
 			),
 			list(
 				tag = "quasar",
 				label = "Quasar",
-			), 0.75;
-			list(
+			), 0.75; list(
 				tag = "accretiondisk",
 				label = "Accretion disk",
 			),
